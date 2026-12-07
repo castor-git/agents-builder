@@ -1,0 +1,8 @@
+{
+  "name": "Agent AI Studio",
+  "description": "Advanced AI Agent Studio, Multi-Agent Workflows, and Autonomous Task Orchestrator powered by Gemini",
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "permissions": []
+}
